@@ -33,3 +33,22 @@ Icon from [Flaticon](http://www.flaticon.com):
 
 	Date        Hour   SFI   A   K Exp.K   R SA    GMF   Aurora   Logger
 	19-May-2010   21    69  12   3     0   0 qui   qui       no <DK0WCY>
+
+## Bands
+
+* 137 kHz (VLF)
+* 1.8 MHz (160m)
+* 3.5 MHz (80m)
+* 7 MHz (40m)
+* 10.1 MHz (30m)
+* 14 MHz (20m)
+* 18 MHz (17m)
+* 21 MHz (15m)
+* 24.9 MHz (12m)
+* 28 MHz (10m)
+* 50 MHz (6m)
+* 70 MHz (4m)
+* 144 MHz (2m)
+* 430 MHz (70cm)
+* 1.2 GHz (23cm)
+* SHF (> 23cm)
