@@ -12,7 +12,7 @@ Welcome to the gdx wiki!
 
 * [http://www.dxcluster.info/commands.htm](http://www.dxcluster.info/commands.htm)
 
-* [http://www.febo.com/packet/clx/clx-7.html](http://www.dxcluster.info/commands.htm)
+* [http://www.febo.com/packet/clx/clx-7.html](http://www.febo.com/packet/clx/clx-7.html)
 ## Application icon
 Icon from [Flaticon](http://www.flaticon.com):
 
