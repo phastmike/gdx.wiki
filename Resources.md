@@ -1,0 +1,50 @@
+# Resources
+
+**List of Telnet DX Clusters**
+
+[http://www.g4bki.com/clusters.htm](http://www.g4bki.com/clusters.htm)
+
+**Client Commands**
+
+* [http://www.dxcluster.info/commands.htm](http://www.dxcluster.info/commands.htm)
+
+* [http://www.febo.com/packet/clx/clx-7.html](http://www.febo.com/packet/clx/clx-7.html)
+## Application icon
+Icon from [Flaticon](http://www.flaticon.com):
+
+[![AppIcon](/data/icons/hicolor/48x48/apps/org.ampr.ct1enq.gdx.png "Application icon")](https://www.flaticon.com/free-icon/network_148800#term=network&page=1&position=33)
+
+
+## Info on Frames
+
+	00000000011111111112222222222333333333344444444445555555555666666666677777777778
+	12345678901234567890123456789012345678901234567890123456789012345678901234567890
+	 14233.0  SV9OFS      19-May-2010 2215Z  tnx kontantinos 73          <YV5HNJ>    # Show Dx result
+	DX de PY3CEJ:     1826.0  9U4M         559 Good signal live my site   2253Z GG40 # Real spot
+
+    WWV data
+
+	Date        Hour   SFI   A   K Forecast                               Logger
+	19-May-2010   21    69   6   1 No Storms -> No Storms                <VE7CC>
+
+	Date        Hour   SFI   A   K Exp.K   R SA    GMF   Aurora   Logger
+	19-May-2010   21    69  12   3     0   0 qui   qui       no <DK0WCY>
+
+## Bands
+
+* 137 kHz (VLF)
+* 1.8 MHz (160m)
+* 3.5 MHz (80m)
+* 7 MHz (40m)
+* 10.1 MHz (30m)
+* 14 MHz (20m)
+* 18 MHz (17m)
+* 21 MHz (15m)
+* 24.9 MHz (12m)
+* 28 MHz (10m)
+* 50 MHz (6m)
+* 70 MHz (4m)
+* 144 MHz (2m)
+* 430 MHz (70cm)
+* 1.2 GHz (23cm)
+* SHF (> 23cm)
