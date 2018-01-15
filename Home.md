@@ -9,6 +9,7 @@ Welcome to the gdx wiki!
 [http://www.g4bki.com/clusters.htm](http://www.g4bki.com/clusters.htm)
 
 **DXCluster Clients for Linux**
+
 [XDX](https://sourceforge.net/projects/xdxclusterclient/)
 
 **Client Commands**
