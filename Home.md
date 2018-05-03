@@ -7,6 +7,8 @@ Welcome to the gdx wiki!
 **List of Telnet DX Clusters**
 
 [http://www.g4bki.com/clusters.htm](http://www.g4bki.com/clusters.htm)
+[CC Cluster Commands](http://bcdxc.org/ve7cc/ccc/CCC_Commands.htm)
+[CTY.DAT File format](https://www.country-files.com/cty-dat-format/)
 
 **DXCluster Clients for Linux**
 
@@ -50,6 +52,7 @@ Icon from [Flaticon](http://www.flaticon.com):
 * 137 kHz (VLF)
 * 1.8 MHz (160m)
 * 3.5 MHz (80m)
+* 5.3/5.4 MHz (60m) - Some channels / Some countries
 * 7 MHz (40m)
 * 10.1 MHz (30m)
 * 14 MHz (20m)
@@ -62,4 +65,5 @@ Icon from [Flaticon](http://www.flaticon.com):
 * 144 MHz (2m)
 * 430 MHz (70cm)
 * 1.2 GHz (23cm)
-* SHF (> 23cm)
+* 2.4 GHz (12cm)
+* Some more above
