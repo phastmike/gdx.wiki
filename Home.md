@@ -20,7 +20,7 @@ Welcome to the gdx wiki!
 **Client Commands**
 
 * [http://www.dxcluster.info/commands.htm](http://www.dxcluster.info/commands.htm)
-
+* [CC Cluster Commands](http://bcdxc.org/ve7cc/ccc/CCC_Commands.htm)
 * [http://www.febo.com/packet/clx/clx-7.html](http://www.febo.com/packet/clx/clx-7.html)
 ## Application icon
 Icon from [Flaticon](http://www.flaticon.com):
