@@ -8,8 +8,6 @@ Welcome to the gdx wiki!
 
 [http://www.g4bki.com/clusters.htm](http://www.g4bki.com/clusters.htm)
 
-[CC Cluster Commands](http://bcdxc.org/ve7cc/ccc/CCC_Commands.htm)
-
 [CTY.DAT File format](https://www.country-files.com/cty-dat-format/)
 
 
