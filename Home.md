@@ -80,3 +80,5 @@ If there are changes in pot/po files then, inside the meson "build" folder, do:
 
 - `ninja gdx-pot` for pot file
 - `ninja gdx-update-po` for po files
+
+More info [here](https://mesonbuild.com/Localisation.html)
