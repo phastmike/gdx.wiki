@@ -73,3 +73,10 @@ Icon from [Flaticon](http://www.flaticon.com):
 * 1.2 GHz (23cm)
 * 2.4 GHz (12cm)
 * Some more above
+
+# Localization i18n
+
+If there are changes in pot/po files then, inside the meson "build" folder, do:
+
+- `ninja gdx-pot` for pot file
+- `ninja gdx-update-po` for po files
