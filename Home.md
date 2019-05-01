@@ -1,84 +1,67 @@
-# Gdx
+# Gdx Wiki
 
 Welcome to the gdx wiki!
 
-## Resources
+# What is gdx
 
-**List of Telnet DX Clusters**
+A DX Cluster client for Radio amateurs. It allows hamradio operators to connect to the Packet Radio DX Clusters network via telnet. Connection via radio frequency modem, or TNC, not available at the moment.
 
-[http://www.g4bki.com/clusters.htm](http://www.g4bki.com/clusters.htm)
+## What is the DX Cluster network
 
-[CTY.DAT File format](https://www.country-files.com/cty-dat-format/)
+The DX Cluster network it's a legacy service, still in active use today, that used the packet radio network to broadcast DX information. Developed, initially, to use RF network links (AX25), it has migrated, mostly, to the Internet.
 
+## DX Cluster node software
+There are a few software packages that implement this kind of service and due to the legacy they all provide a ASCII based interface to the user leaving the [AK1A PC protocol](http://www.dxcluster.org/tech/pcprot.html) to the cluster nodes. Well, this is not exactly true because some developers added additional commands to force the reception of dx spots with the [PC protocol](http://www.dxcluster.org/tech/pcprot.html) semantic. Of course this depends on the cluster node software to support it. Nevertheless, support for different methods is necessary (standard and enhanced).
 
-**DXCluster Clients for Linux**
+[More information](https://en.wikipedia.org/wiki/DX_cluster) available on Wikipedia
 
-[XDX](https://sourceforge.net/projects/xdxclusterclient/)
+## Limitations
 
-**Client Commands**
+For many years, the service was provided solely by AK1A Packet Cluster software. This was a paid software and in the late 90's some alternatives started to emerge. Nowadays most nodes use [DXSpider](http://www.dxcluster.org/main/) or AR-Cluster.
 
-* [http://www.dxcluster.info/commands.htm](http://www.dxcluster.info/commands.htm)
-* [CC Cluster Commands](http://bcdxc.org/ve7cc/ccc/CCC_Commands.htm)
-* [http://www.febo.com/packet/clx/clx-7.html](http://www.febo.com/packet/clx/clx-7.html)
-## Application icon
-Icon from [Flaticon](http://www.flaticon.com):
+These software applications provide a console based user interface (session) and they tried to implement the same, or almost similar, experience but each application has it's own minor variations. This means that some commands, or lack of, are specific to the service software being used.
 
-[![AppIcon](/data/icons/hicolor/48x48/apps/org.ampr.ct1enq.gdx.png "Application icon")](https://www.flaticon.com/free-icon/network_148800#term=network&page=1&position=33)
+Nodes use a protocol, known as [PC protocol](http://www.dxcluster.org/tech/pcprot.html), to communicate. Most of this protocol has been reverse engineered due to AK1A being a commercial product and lack of documentation.
 
+# Building and running
 
-## Info on Frames
+Start by cloning this repository:
 
-    Spot
+	$ git clone https://github.com/phastmike/gdx
 
-	00000000011111111112222222222333333333344444444445555555555666666666677777777778
-	12345678901234567890123456789012345678901234567890123456789012345678901234567890
-	 14233.0  SV9OFS      19-May-2010 2215Z  tnx kontantinos 73          <YV5HNJ>    # Show Dx result
-	144310.0  ON5NY       18-Aug-2018 1518Z  JO01JK<TR>JO10MV 57          <M0WGF>
-	1296830.0  GB3MHZ/B    18-Aug-2018 1516Z  539 JO02PB                   <F5HRY>
-	10368875.0  ON0EME/B    18-Aug-2018 1517Z  jo21jg<tr>jo41pu 539        <DL6NCI>
+To build it, `cd` into the repository and run:
 
-	DX de PY3CEJ:     1826.0  9U4M         559 Good signal live my site   2253Z GG40 # Real spot
-	DX de DL6NCI: 10368875.0  ON0EME/B     jo21jg<tr>jo41pu 539           1517Z
+	$ meson build && cd build && ninja
 
-    WWV data
+Then run the application it with:
 
-	00000000011111111112222222222333333333344444444445555555555666666666677777777778
-	12345678901234567890123456789012345678901234567890123456789012345678901234567890
-        WCY de DK0WCY-1 <00> : K=1 expK=0 A=5 R=13 SFI=71 SA=qui GMF=qui Au=no #Ends here (VE7CC)
-        WWV de VE7CC <00>:   SFI=70, A=5, K=0, No Storms -> No Storms #Ends here
+	$ ./src/gdx
 
-	Date        Hour   SFI   A   K Forecast                               Logger
-	19-May-2010   21    69   6   1 No Storms -> No Storms                <VE7CC>
+If you wish to install gdx then run
 
-	Date        Hour   SFI   A   K Exp.K   R SA    GMF   Aurora   Logger
-	19-May-2010   21    69  12   3     0   0 qui   qui       no <DK0WCY>
+	$ sudo ninja install
 
-## Bands
+## Screenshot
 
-* 137 kHz (VLF)
-* 1.8 MHz (160m)
-* 3.5 MHz (80m)
-* 5.3/5.4 MHz (60m) - Some channels / Some countries
-* 7 MHz (40m)
-* 10.1 MHz (30m)
-* 14 MHz (20m)
-* 18 MHz (17m)
-* 21 MHz (15m)
-* 24.9 MHz (12m)
-* 28 MHz (10m)
-* 50 MHz (6m)
-* 70 MHz (4m)
-* 144 MHz (2m)
-* 430 MHz (70cm)
-* 1.2 GHz (23cm)
-* 2.4 GHz (12cm)
-* Some more above
+![Screenshot](/data/screenshots/screenshot4.png "Screenshot")
 
-# Localization i18n
+## Dependencies
 
-If there are changes in pot/po files then, inside the meson "build" folder, do:
+* meson (>= 0.40.0)
+* ninja (>= 1.6.0)
+* valac (>= 0.38.3)
+* Gtk+ (>= 3.18)
+* libgee
 
-- `ninja gdx-pot` for pot file
-- `ninja gdx-update-po` for po files
+Probably will work with some previous versions but has not been tested.
 
-More info [here](https://mesonbuild.com/Localisation.html)
+## Debug
+
+To enable debug messages, set:
+
+    export G_MESSAGES_DEBUG=all
+
+## First use
+
+* User must set its callsign (default NOCALL) before connecting to any node
+
