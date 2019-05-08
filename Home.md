@@ -1,3 +1,5 @@
+[[images/org.ampr.ct1enq.gdx.png]]
+
 # Gdx Wiki
 
 Welcome to the gdx wiki!
